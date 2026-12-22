@@ -12,21 +12,21 @@
 <nav><a href="index.html">Support</a></nav>
 
 <h2>In short</h2>
-<p>Gustline has no accounts. Your spots, your weight and your gear stay on your device. To fetch forecasts, our server gets the places of your spots rounded to about 5 km; if you turn on the evening alert, it also gets what it needs to send it (listed below). The app sends anonymous usage statistics so that we can see which screens help people; you can switch them off in the app at any time.</p>
+<p>Gustline has no accounts. Your spots, your weight and your gear stay on your device. To fetch forecasts, our server gets the places of your spots rounded to about 5 km; if you turn on the evening alert, it also gets what it needs to send it (listed below). The app sends usage statistics, tied only to a random install number, so that we can see which screens help people; they are on by default and you can switch them off in the app at any time.</p>
 
 <h2>Forecasts</h2>
 <p>To show the forecast for a spot, the app asks our weather server for that place, rounded to about 5 km. The server keeps no log of which places were asked for. Forecasts are stored on your device so that the app and its widgets work without a network.</p>
 <p>When you add a spot, Apple’s map service is asked once for the time zone of that place, so that times are shown as they are at the spot.</p>
 
 <h2>The evening alert</h2>
-<p>If you turn on “Tell me the evening before it blows”, the app sends our alert server: the push token Apple gives this install, your time zone, language, 12- or 24-hour clock, the hour you chose, your wind unit, and for each spot with an alert its name as you typed it, its place rounded to about 5 km, its time zone and the wind limits and directions that suit you. The server uses this only to check tomorrow’s forecast and send one notification. Turn the alerts off, or delete the app, and the server forgets the device; Apple also tells it when a token stops working.</p>
+<p>If you turn on “Tell me the evening before it blows”, the app sends our alert server: the push token Apple gives this install, your time zone, language, 12- or 24-hour clock, the hour you chose, your wind unit, and for each spot with an alert its id, its name as you typed it, its place rounded to about 5 km, its time zone, the wind limits and directions that suit you, the hours of the day (08–20) and the days (every day or weekends) to watch. The server uses this only to check tomorrow’s forecast and send one notification. Turn the alerts off, or delete the app, and the server forgets the device; Apple also tells it when a token stops working.</p>
 
 <h2>Location</h2>
 <p>Gustline never asks for your location. A spot is a place you tap on the map yourself.</p>
 
-<h2>Anonymous statistics</h2>
+<h2>Usage statistics</h2>
 <p>We use Google Analytics for Firebase to see which screens and buttons are used, for how long, the steps of the first launch, and whether Plus was bought. The names and places of your spots, your weight and your gear sizes are never included.</p>
-<p>Each install gets a random number that is not linked to your name, Apple Account or contact details. With it go the app’s version, the kind of device, its language and an approximate region that Google works out from the internet address. Purchases carry the plan, its state and Apple’s transaction number. We do not use any of this for advertising or to follow you across other apps and sites. Google processes the data under its Firebase privacy terms. Statistics are on from the first launch, as nothing in them identifies you; to stop them at any time: Me → “Share anonymous usage stats”. When they are off, nothing more is sent to Google.</p>
+<p>Each install gets a random number that is not linked to your name, Apple Account or contact details. With it go the app’s version, the kind of device, its language and an approximate region that Google works out from the internet address. Purchases carry the plan, its state and Apple’s transaction number. We do not use any of this for advertising or to follow you across other apps and sites. Google processes the data under its Firebase privacy terms. Statistics are on by default from the first launch; to stop them at any time: Me → “Share usage statistics”. When they are off, nothing more is sent to Google.</p>
 <p>If you came from an advertisement, Apple may send us an anonymous copy of its own notice that an advertisement led to an install. It does not say who you are.</p>
 
 <h2>Purchases</h2>
